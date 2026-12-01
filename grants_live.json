@@ -1,17 +1,16 @@
 {
-  "scraped_at": "2026-11-30T15:35:16+05:30",
-  "scraped_label": "30 Nov 2026, 03:35 PM IST",
+  "scraped_at": "2026-12-01T23:09:20+05:30",
+  "scraped_label": "01 Dec 2026, 11:09 PM IST",
   "total": 34,
   "by_status": {
-    "closed": 14,
-    "closing": 8,
+    "closed": 17,
+    "closing": 5,
     "rolling": 6,
     "open": 1,
     "anticipated": 5
   },
   "urgent_grants": [
     "Prime Minister Early Career Research Grant (PMECRG)",
-    "Call for Research Proposals (Only for the Northeastern Region of India) under the \"Human Resource Development (HRD- Sub Scheme for Health Research\" of the Department of Health Research (MoHFW",
     "Emerging Global Leader Award (K43)"
   ],
   "grants": [
@@ -23,7 +22,7 @@
       "status": "closed",
       "dl": "2026-02-10",
       "dlLabel": "Feb 10, 2026 🚨 URGENT",
-      "days_remaining": -293,
+      "days_remaining": -294,
       "funding": "Amount as per ANRF norms (multi-year)",
       "cat2": "Senior Fellowship",
       "tags": [
@@ -33,7 +32,7 @@
       ],
       "focus": "Advanced research across all disciplines including pharmacy, clinical research, pharmacovigilance, biomedical, and neuroscience. Check anrfonline.in for full call details.",
       "url": "https://anrfonline.in",
-      "source": "anrfonline.in / phdtalks.org (verified 30 Nov 2026, 03:35 PM IST)",
+      "source": "anrfonline.in / phdtalks.org (verified 01 Dec 2026, 11:09 PM IST)",
       "elig": [
         "Very senior Indian scientists with outstanding contributions",
         "Must hold regular position at recognised Indian institution"
@@ -43,7 +42,7 @@
         "Private college faculty without institutional recognition"
       ],
       "scraped": true,
-      "scraped_at": "2026-11-30T15:35:16+05:30"
+      "scraped_at": "2026-12-01T23:09:20+05:30"
     },
     {
       "id": "anrf_scraped_2",
@@ -53,7 +52,7 @@
       "status": "closed",
       "dl": "2026-02-17",
       "dlLabel": "Feb 17, 2026 🚨 URGENT",
-      "days_remaining": -286,
+      "days_remaining": -287,
       "funding": "Amount as per ANRF norms (multi-year)",
       "cat2": "Post-Doctoral Fellowship",
       "tags": [
@@ -65,7 +64,7 @@
       ],
       "focus": "Advanced research across all disciplines including pharmacy, clinical research, pharmacovigilance, biomedical, and neuroscience. Check anrfonline.in for full call details.",
       "url": "https://anrfonline.in",
-      "source": "anrfonline.in / phdtalks.org (verified 30 Nov 2026, 03:35 PM IST)",
+      "source": "anrfonline.in / phdtalks.org (verified 01 Dec 2026, 11:09 PM IST)",
       "elig": [
         "Indian PhD holders within 2 years of degree award",
         "Age ≤35 years (relaxation for SC/ST/OBC/Women)",
@@ -76,7 +75,7 @@
         "Private college faculty without institutional recognition"
       ],
       "scraped": true,
-      "scraped_at": "2026-11-30T15:35:16+05:30"
+      "scraped_at": "2026-12-01T23:09:20+05:30"
     },
     {
       "id": "anrf_scraped_3",
@@ -86,7 +85,7 @@
       "status": "closed",
       "dl": "2026-05-08",
       "dlLabel": "May 8, 2026 🚨 URGENT",
-      "days_remaining": -206,
+      "days_remaining": -207,
       "funding": "Amount as per ANRF norms (multi-year)",
       "cat2": "Research Grant",
       "tags": [
@@ -97,7 +96,7 @@
       ],
       "focus": "Advanced research across all disciplines including pharmacy, clinical research, pharmacovigilance, biomedical, and neuroscience. Check anrfonline.in for full call details.",
       "url": "https://anrfonline.in",
-      "source": "anrfonline.in / phdtalks.org (verified 30 Nov 2026, 03:35 PM IST)",
+      "source": "anrfonline.in / phdtalks.org (verified 01 Dec 2026, 11:09 PM IST)",
       "elig": [
         "Indian researchers at UGC/AICTE-recognised institutions",
         "PhD qualification mandatory for PI",
@@ -109,7 +108,7 @@
         "Private college faculty without institutional recognition"
       ],
       "scraped": true,
-      "scraped_at": "2026-11-30T15:35:16+05:30"
+      "scraped_at": "2026-12-01T23:09:20+05:30"
     },
     {
       "id": "anrf_scraped_4",
@@ -119,7 +118,7 @@
       "status": "closed",
       "dl": "2026-05-08",
       "dlLabel": "May 8, 2026 🚨 URGENT",
-      "days_remaining": -206,
+      "days_remaining": -207,
       "funding": "Amount as per ANRF norms (multi-year)",
       "cat2": "Research Grant",
       "tags": [
@@ -130,7 +129,7 @@
       ],
       "focus": "Advanced research across all disciplines including pharmacy, clinical research, pharmacovigilance, biomedical, and neuroscience. Check anrfonline.in for full call details.",
       "url": "https://anrfonline.in",
-      "source": "anrfonline.in / phdtalks.org (verified 30 Nov 2026, 03:35 PM IST)",
+      "source": "anrfonline.in / phdtalks.org (verified 01 Dec 2026, 11:09 PM IST)",
       "elig": [
         "Indian researchers at UGC/AICTE-recognised institutions",
         "PhD qualification mandatory for PI",
@@ -142,7 +141,7 @@
         "Private college faculty without institutional recognition"
       ],
       "scraped": true,
-      "scraped_at": "2026-11-30T15:35:16+05:30"
+      "scraped_at": "2026-12-01T23:09:20+05:30"
     },
     {
       "id": "anrf_scraped_5",
@@ -152,7 +151,7 @@
       "status": "closed",
       "dl": "2026-07-31",
       "dlLabel": "Jul 31, 2026 🚨 URGENT",
-      "days_remaining": -122,
+      "days_remaining": -123,
       "funding": "Amount as per ANRF norms (multi-year)",
       "cat2": "Senior Fellowship",
       "tags": [
@@ -162,7 +161,7 @@
       ],
       "focus": "Advanced research across all disciplines including pharmacy, clinical research, pharmacovigilance, biomedical, and neuroscience. Check anrfonline.in for full call details.",
       "url": "https://anrfonline.in",
-      "source": "anrfonline.in / phdtalks.org (verified 30 Nov 2026, 03:35 PM IST)",
+      "source": "anrfonline.in / phdtalks.org (verified 01 Dec 2026, 11:09 PM IST)",
       "elig": [
         "Eminent senior Indian scientists with international recognition",
         "All disciplines including biomedical, pharmacy, clinical research"
@@ -172,7 +171,7 @@
         "Private college faculty without institutional recognition"
       ],
       "scraped": true,
-      "scraped_at": "2026-11-30T15:35:16+05:30"
+      "scraped_at": "2026-12-01T23:09:20+05:30"
     },
     {
       "id": "anrf_scraped_6",
@@ -182,7 +181,7 @@
       "status": "closed",
       "dl": "2026-10-15",
       "dlLabel": "Oct 15, 2026 🚨 URGENT",
-      "days_remaining": -46,
+      "days_remaining": -47,
       "funding": "Amount as per ANRF norms (multi-year)",
       "cat2": "Research Grant",
       "tags": [
@@ -193,7 +192,7 @@
       ],
       "focus": "Advanced research across all disciplines including pharmacy, clinical research, pharmacovigilance, biomedical, and neuroscience. Check anrfonline.in for full call details.",
       "url": "https://anrfonline.in",
-      "source": "anrfonline.in / phdtalks.org (verified 30 Nov 2026, 03:35 PM IST)",
+      "source": "anrfonline.in / phdtalks.org (verified 01 Dec 2026, 11:09 PM IST)",
       "elig": [
         "Indian researchers at UGC/AICTE-recognised institutions",
         "PhD qualification mandatory for PI",
@@ -205,7 +204,7 @@
         "Private college faculty without institutional recognition"
       ],
       "scraped": true,
-      "scraped_at": "2026-11-30T15:35:16+05:30"
+      "scraped_at": "2026-12-01T23:09:20+05:30"
     },
     {
       "id": "anrf_scraped_7",
@@ -215,7 +214,7 @@
       "status": "closed",
       "dl": "2026-11-03",
       "dlLabel": "Nov 3, 2026 🚨 URGENT",
-      "days_remaining": -27,
+      "days_remaining": -28,
       "funding": "Amount as per ANRF norms (multi-year)",
       "cat2": "Inclusivity Grant",
       "tags": [
@@ -226,7 +225,7 @@
       ],
       "focus": "Advanced research across all disciplines including pharmacy, clinical research, pharmacovigilance, biomedical, and neuroscience. Check anrfonline.in for full call details.",
       "url": "https://anrfonline.in",
-      "source": "anrfonline.in / phdtalks.org (verified 30 Nov 2026, 03:35 PM IST)",
+      "source": "anrfonline.in / phdtalks.org (verified 01 Dec 2026, 11:09 PM IST)",
       "elig": [
         "Indian researchers at UGC/AICTE-recognised institutions",
         "PhD qualification mandatory for PI",
@@ -238,7 +237,7 @@
         "Private college faculty without institutional recognition"
       ],
       "scraped": true,
-      "scraped_at": "2026-11-30T15:35:16+05:30"
+      "scraped_at": "2026-12-01T23:09:20+05:30"
     },
     {
       "id": "anrf_scraped_8",
@@ -248,7 +247,7 @@
       "status": "closing",
       "dl": "2026-12-02",
       "dlLabel": "Dec 2, 2026 🚨 URGENT",
-      "days_remaining": 2,
+      "days_remaining": 1,
       "funding": "Amount as per ANRF norms (multi-year)",
       "cat2": "Early Career Grant",
       "tags": [
@@ -260,7 +259,7 @@
       ],
       "focus": "Advanced research across all disciplines including pharmacy, clinical research, pharmacovigilance, biomedical, and neuroscience. Check anrfonline.in for full call details.",
       "url": "https://anrfonline.in",
-      "source": "anrfonline.in / phdtalks.org (verified 30 Nov 2026, 03:35 PM IST)",
+      "source": "anrfonline.in / phdtalks.org (verified 01 Dec 2026, 11:09 PM IST)",
       "elig": [
         "Indian researchers at UGC/AICTE-recognised institutions",
         "PhD qualification mandatory for PI",
@@ -272,7 +271,7 @@
         "Private college faculty without institutional recognition"
       ],
       "scraped": true,
-      "scraped_at": "2026-11-30T15:35:16+05:30"
+      "scraped_at": "2026-12-01T23:09:20+05:30"
     },
     {
       "id": "anrf_scraped_9",
@@ -294,7 +293,7 @@
       ],
       "focus": "Advanced research across all disciplines including pharmacy, clinical research, pharmacovigilance, biomedical, and neuroscience. Check anrfonline.in for full call details.",
       "url": "https://anrfonline.in",
-      "source": "anrfonline.in / phdtalks.org (verified 30 Nov 2026, 03:35 PM IST)",
+      "source": "anrfonline.in / phdtalks.org (verified 01 Dec 2026, 11:09 PM IST)",
       "elig": [
         "Indian researchers currently working outside India",
         "Age ≤40 years at time of application",
@@ -305,17 +304,17 @@
         "Private college faculty without institutional recognition"
       ],
       "scraped": true,
-      "scraped_at": "2026-11-30T15:35:16+05:30"
+      "scraped_at": "2026-12-01T23:09:20+05:30"
     },
     {
       "id": "icmr_scraped_1",
       "funder": "ICMR",
       "cat": "🔄 Live – ICMR",
-      "title": "Announcements ⮜ ⏸ ⮞ Inviting public comments on Indian TPP for Open RT-PCR for Tuberculosis",
+      "title": "Announcements ⮜ ⏸ ⮞ Compendium: Research in Action & Impact in Practice, 25 stories of change Inviting public comments on Indian TPP for Open RT-PCR for Tuberculosis",
       "status": "closing",
       "dl": "2026-12-10",
       "dlLabel": "Dec 10, 2026",
-      "days_remaining": 10,
+      "days_remaining": 9,
       "funding": "As per ICMR norms",
       "cat2": "ICMR Grant / EoI",
       "tags": [
@@ -325,8 +324,8 @@
         "Pharmacy"
       ],
       "focus": "Health research — see official ICMR page for full details.",
-      "url": "https://www.icmr.gov.in/icmrobject/uploads/WhatsNew/1795608190_indiantppforopenrt-pcrfortuberculosis_forpubliccomments.pdf",
-      "source": "icmr.gov.in (auto-scraped 30 Nov 2026, 03:35 PM IST)",
+      "url": "https://www.icmr.gov.in/icmrobject/uploads/books/1796120766_icmrcompendium2026_final_digitalcopy.pdf ",
+      "source": "icmr.gov.in (auto-scraped 01 Dec 2026, 11:09 PM IST)",
       "elig": [
         "Indian researchers at recognised institutions",
         "PI must hold MD/PhD or equivalent",
@@ -334,17 +333,46 @@
       ],
       "inelig": [],
       "scraped": true,
-      "scraped_at": "2026-11-30T15:35:16+05:30"
+      "scraped_at": "2026-12-01T23:09:20+05:30"
     },
     {
       "id": "icmr_scraped_2",
+      "funder": "ICMR",
+      "cat": "🔄 Live – ICMR",
+      "title": "Compendium: Research in Action & Impact in Practice, 25 stories of change Inviting public comments on Indian TPP for Open RT-PCR for Tuberculosis",
+      "status": "closing",
+      "dl": "2026-12-10",
+      "dlLabel": "Dec 10, 2026",
+      "days_remaining": 9,
+      "funding": "As per ICMR norms",
+      "cat2": "ICMR Grant / EoI",
+      "tags": [
+        "India",
+        "Clinical",
+        "Health",
+        "Pharmacy"
+      ],
+      "focus": "Health research — see official ICMR page for full details.",
+      "url": "https://www.icmr.gov.in/icmrobject/uploads/books/1796120766_icmrcompendium2026_final_digitalcopy.pdf ",
+      "source": "icmr.gov.in (auto-scraped 01 Dec 2026, 11:09 PM IST)",
+      "elig": [
+        "Indian researchers at recognised institutions",
+        "PI must hold MD/PhD or equivalent",
+        "See official call PDF for full eligibility"
+      ],
+      "inelig": [],
+      "scraped": true,
+      "scraped_at": "2026-12-01T23:09:20+05:30"
+    },
+    {
+      "id": "icmr_scraped_3",
       "funder": "ICMR",
       "cat": "🔄 Live – ICMR",
       "title": "Inviting public comments on Indian TPP for Open RT-PCR for Tuberculosis",
       "status": "closing",
       "dl": "2026-12-10",
       "dlLabel": "Dec 10, 2026",
-      "days_remaining": 10,
+      "days_remaining": 9,
       "funding": "As per ICMR norms",
       "cat2": "ICMR Grant / EoI",
       "tags": [
@@ -355,7 +383,7 @@
       ],
       "focus": "Health research — see official ICMR page for full details.",
       "url": "https://www.icmr.gov.in/icmrobject/uploads/WhatsNew/1795608190_indiantppforopenrt-pcrfortuberculosis_forpubliccomments.pdf",
-      "source": "icmr.gov.in (auto-scraped 30 Nov 2026, 03:35 PM IST)",
+      "source": "icmr.gov.in (auto-scraped 01 Dec 2026, 11:09 PM IST)",
       "elig": [
         "Indian researchers at recognised institutions",
         "PI must hold MD/PhD or equivalent",
@@ -363,46 +391,17 @@
       ],
       "inelig": [],
       "scraped": true,
-      "scraped_at": "2026-11-30T15:35:16+05:30"
-    },
-    {
-      "id": "icmr_scraped_3",
-      "funder": "ICMR",
-      "cat": "🔄 Live – ICMR",
-      "title": "Call for Research Proposals (Only for the Northeastern Region of India) under the \"Human Resource Development (HRD- Sub Scheme for Health Research\" of the Department of Health Research (MoHFW",
-      "status": "closing",
-      "dl": "2026-11-30",
-      "dlLabel": "Nov 30, 2026 🚨 URGENT",
-      "days_remaining": 0,
-      "funding": "As per ICMR norms",
-      "cat2": "ICMR Grant / EoI",
-      "tags": [
-        "India",
-        "Clinical",
-        "Health",
-        "Pharmacy"
-      ],
-      "focus": "Health research — see official ICMR page for full details.",
-      "url": "https://www.icmr.gov.in/icmrobject/uploads/Call/1790596857_calln_rdhr.pdf",
-      "source": "icmr.gov.in (auto-scraped 30 Nov 2026, 03:35 PM IST)",
-      "elig": [
-        "Indian researchers at recognised institutions",
-        "PI must hold MD/PhD or equivalent",
-        "See official call PDF for full eligibility"
-      ],
-      "inelig": [],
-      "scraped": true,
-      "scraped_at": "2026-11-30T15:35:16+05:30"
+      "scraped_at": "2026-12-01T23:09:20+05:30"
     },
     {
       "id": "icmr_scraped_4",
       "funder": "ICMR",
       "cat": "🔄 Live – ICMR",
       "title": "Search for ICMR's calls for proposals Title Date Search Reset Archive Results Serial Number Title",
-      "status": "closing",
-      "dl": "2026-12-24",
-      "dlLabel": "Dec 24, 2026",
-      "days_remaining": 24,
+      "status": "closed",
+      "dl": "2026-11-30",
+      "dlLabel": "Nov 30, 2026 🚨 URGENT",
+      "days_remaining": -1,
       "funding": "As per ICMR norms",
       "cat2": "ICMR Grant / EoI",
       "tags": [
@@ -413,7 +412,7 @@
       ],
       "focus": "Health research — see official ICMR page for full details.",
       "url": "https://www.icmr.gov.in/reset_search/call-for-proposals",
-      "source": "icmr.gov.in (auto-scraped 30 Nov 2026, 03:35 PM IST)",
+      "source": "icmr.gov.in (auto-scraped 01 Dec 2026, 11:09 PM IST)",
       "elig": [
         "Indian researchers at recognised institutions",
         "PI must hold MD/PhD or equivalent",
@@ -421,17 +420,17 @@
       ],
       "inelig": [],
       "scraped": true,
-      "scraped_at": "2026-11-30T15:35:16+05:30"
+      "scraped_at": "2026-12-01T23:09:20+05:30"
     },
     {
       "id": "icmr_scraped_5",
       "funder": "ICMR",
       "cat": "🔄 Live – ICMR",
       "title": "Archive Results Serial Number Title",
-      "status": "closing",
-      "dl": "2026-12-24",
-      "dlLabel": "Dec 24, 2026",
-      "days_remaining": 24,
+      "status": "closed",
+      "dl": "2026-11-30",
+      "dlLabel": "Nov 30, 2026 🚨 URGENT",
+      "days_remaining": -1,
       "funding": "As per ICMR norms",
       "cat2": "ICMR Grant / EoI",
       "tags": [
@@ -442,7 +441,7 @@
       ],
       "focus": "Health research — see official ICMR page for full details.",
       "url": "https://www.icmr.gov.in/call-for-proposals?archive=1",
-      "source": "icmr.gov.in (auto-scraped 30 Nov 2026, 03:35 PM IST)",
+      "source": "icmr.gov.in (auto-scraped 01 Dec 2026, 11:09 PM IST)",
       "elig": [
         "Indian researchers at recognised institutions",
         "PI must hold MD/PhD or equivalent",
@@ -450,17 +449,17 @@
       ],
       "inelig": [],
       "scraped": true,
-      "scraped_at": "2026-11-30T15:35:16+05:30"
+      "scraped_at": "2026-12-01T23:09:20+05:30"
     },
     {
       "id": "icmr_scraped_6",
       "funder": "ICMR",
       "cat": "🔄 Live – ICMR",
       "title": "Serial Number Title",
-      "status": "closing",
-      "dl": "2026-12-24",
-      "dlLabel": "Dec 24, 2026",
-      "days_remaining": 24,
+      "status": "closed",
+      "dl": "2026-11-30",
+      "dlLabel": "Nov 30, 2026 🚨 URGENT",
+      "days_remaining": -1,
       "funding": "As per ICMR norms",
       "cat2": "ICMR Grant / EoI",
       "tags": [
@@ -470,8 +469,8 @@
         "Pharmacy"
       ],
       "focus": "Health research — see official ICMR page for full details.",
-      "url": "https://www.icmr.gov.in/icmrobject/uploads/Call/1793616571_eoi_occupationalpesticideexposureandpreventiveinterventions_icmr-niohr.pdf",
-      "source": "icmr.gov.in (auto-scraped 30 Nov 2026, 03:35 PM IST)",
+      "url": "https://www.icmr.gov.in/icmrobject/uploads/Call/1790596857_calln_rdhr.pdf",
+      "source": "icmr.gov.in (auto-scraped 01 Dec 2026, 11:09 PM IST)",
       "elig": [
         "Indian researchers at recognised institutions",
         "PI must hold MD/PhD or equivalent",
@@ -479,7 +478,7 @@
       ],
       "inelig": [],
       "scraped": true,
-      "scraped_at": "2026-11-30T15:35:16+05:30"
+      "scraped_at": "2026-12-01T23:09:20+05:30"
     },
     {
       "id": "static_001",
@@ -576,7 +575,7 @@
         "Projects without US institutional partner"
       ],
       "status": "closed",
-      "days_remaining": -116
+      "days_remaining": -117
     },
     {
       "id": "static_004",
@@ -585,7 +584,7 @@
       "title": "Emerging Global Leader Award (K43)",
       "dl": "2026-12-03",
       "open_date": null,
-      "dlLabel": "Dec 3, 2026",
+      "dlLabel": "Dec 3, 2026 🚨 URGENT",
       "funding": "~USD 100,000–250,000/year for 5 years",
       "cat2": "Career Development Award",
       "tags": [
@@ -608,7 +607,7 @@
         "Researchers without confirmed US mentor"
       ],
       "status": "closing",
-      "days_remaining": 3
+      "days_remaining": 2
     },
     {
       "id": "static_005",
@@ -639,7 +638,7 @@
         "Single-country proposals without US partner"
       ],
       "status": "closed",
-      "days_remaining": -189
+      "days_remaining": -190
     },
     {
       "id": "static_006",
@@ -670,7 +669,7 @@
         "Projects outside Merck's 2026 defined thematic areas"
       ],
       "status": "closed",
-      "days_remaining": -91
+      "days_remaining": -92
     },
     {
       "id": "static_007",
@@ -767,7 +766,7 @@
         "High-income country-only proposals"
       ],
       "status": "open",
-      "days_remaining": 121
+      "days_remaining": 120
     },
     {
       "id": "static_010",
@@ -799,7 +798,7 @@
         "Basic science-only projects"
       ],
       "status": "closed",
-      "days_remaining": -90
+      "days_remaining": -91
     },
     {
       "id": "static_011",
@@ -866,7 +865,7 @@
         "Standard clinical projects without interdisciplinary novelty"
       ],
       "status": "closed",
-      "days_remaining": -60
+      "days_remaining": -61
     },
     {
       "id": "static_013",
@@ -963,7 +962,7 @@
         "Foreign-only applicants without Indian institutional partner"
       ],
       "status": "closed",
-      "days_remaining": -153
+      "days_remaining": -154
     },
     {
       "id": "static_016",
@@ -1070,7 +1069,7 @@
         "Stage 1 deadline (Mar 4, 2026) has passed — only full proposals invited now"
       ],
       "status": "closed",
-      "days_remaining": -74
+      "days_remaining": -75
     },
     {
       "id": "static_019",
